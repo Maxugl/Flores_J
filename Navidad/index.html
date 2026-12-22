@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz Navidad</title>
+<link rel="stylesheet" href="estilo.css"></head><body>
+<div id="inicio" style="position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:#05070d">
+  <button id="abrir" style="font-size:20px;padding:14px 28px;cursor:pointer">🎄 Presiona aquí</button>
+</div>
+<button id="mu">♪</button>
+<!-- TU MÚSICA: pon tu canción en esta carpeta con el nombre musica.mp3 -->
+<audio id="cancion" src="Last Christmas.mp3" loop></audio>
+<section>
+  <canvas id="c"></canvas><div id="hud"></div>
+  <div id="cap" contenteditable="true" spellcheck="false">Feliz Navidad 2026</div>
+  <div id="baja">baja ↓</div>
+</section>
+<section><canvas id="ramo"></canvas></section>
+<script src="arbol.js"></script>
+<script src="ramo_datos.js"></script>
+<script src="ramo.js"></script>
+<script>
+const au=document.getElementById('cancion');
+mu.onclick=()=>{if(au.paused){au.play().catch(()=>alert('No encontré musica.mp3 en la carpeta'));mu.textContent='♫';}else{au.pause();mu.textContent='♪';}};
+// al presionar: empieza el árbol desde cero y suena tu música
+abrir.onclick=()=>{inicio.style.display='none';scrollTo(0,0);t0=performance.now();
+ au.play().then(()=>mu.textContent='♫').catch(()=>{});};
+</script>
+</body></html>

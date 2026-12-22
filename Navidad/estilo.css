@@ -1,0 +1,14 @@
+html,body{height:100%;margin:0;overflow:hidden;background:#05070d;color:#e8ecf5;font-family:ui-monospace,Menlo,Consolas,monospace}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+button{background:#151a2a;color:#e8ecf5;border:1px solid #2a3350;border-radius:20px;font:inherit}
+#mu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:10px;z-index:3;font-size:18px;padding:6px 12px;opacity:.7}
+#cap{position:fixed;left:8%;right:8%;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);text-align:center;font-size:12px;color:#8890a8;opacity:0;transition:opacity 1.5s;outline:none;z-index:2}
+#cap:empty::before{content:"Escribe tu dedicatoria…";opacity:.5}
+#hud{position:fixed;left:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 34px);font-size:11px;color:#6a7390;z-index:2;white-space:pre;pointer-events:none}
+/* scroll: una pantalla para el árbol y otra para el ramo */
+html,body{height:auto;overflow-x:hidden;overflow-y:auto}
+html{scroll-snap-type:y mandatory}
+section{position:relative;height:100vh;height:100dvh;scroll-snap-align:start;overflow:hidden}
+#c,#ramo,#cap,#hud{position:absolute}
+#ramo{width:100%;height:100%;object-fit:contain;background:#000;display:block}
+#baja{position:absolute;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 34px);z-index:3;color:#8890a8;font-size:12px}
